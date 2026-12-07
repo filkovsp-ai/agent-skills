@@ -1,0 +1,1 @@
+﻿This one was inspired by Matt Pocock's [wait-what](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) skill.
